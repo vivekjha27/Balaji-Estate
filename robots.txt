@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://vivekjha27.github.io/Balaji-Estate/sitemap.xml
