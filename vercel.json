@@ -3,22 +3,64 @@
     {
       "source": "/(.*\\.(?:webp|jpg|svg))",
       "headers": [
-        { "key": "Cache-Control", "value": "public, max-age=86400, stale-while-revalidate=604800" }
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=86400, stale-while-revalidate=604800"
+        }
       ]
     },
     {
       "source": "/(.*\\.(?:css|js))",
       "headers": [
-        { "key": "Cache-Control", "value": "public, max-age=3600, stale-while-revalidate=86400" }
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=3600, stale-while-revalidate=86400"
+        }
       ]
     },
     {
       "source": "/(.*)",
       "headers": [
-        { "key": "X-Content-Type-Options", "value": "nosniff" },
-        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },
-        { "key": "X-Frame-Options", "value": "SAMEORIGIN" }
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "SAMEORIGIN"
+        }
       ]
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/blog.html",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-coastal-road-and-metro.html",
+      "destination": "/blog/best-areas-to-buy-flat-western-suburbs-mumbai.html",
+      "permanent": true
+    },
+    {
+      "source": "/blog-malad-or-goregaon.html",
+      "destination": "/blog/best-areas-to-buy-flat-western-suburbs-mumbai.html",
+      "permanent": true
+    },
+    {
+      "source": "/blog-reading-floor-plans.html",
+      "destination": "/blog/carpet-area-vs-built-up-area.html",
+      "permanent": true
+    },
+    {
+      "source": "/blog-society-redevelopment.html",
+      "destination": "/blog/",
+      "permanent": true
     }
   ]
 }

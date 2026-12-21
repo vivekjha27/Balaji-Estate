@@ -314,3 +314,23 @@ img[class*="lq"]{background-size:cover;background-position:center}
 .lq7{background-image:url(data:image/webp;base64,UklGRqwAAABXRUJQVlA4IKAAAABwBQCdASoYABIAPu1sqlEppaOiqAqpMB2JQBOmW0g4bIVR2iNrSPyld4/Ppe71VopaZSKgAP5hXtwhCrU3rl1UoIP6pRfzZMCJhkodl3Usx7IEEbhimoGJhFOhIAbX0wL3Eh1z86cxKaVlCnnrqqCcnV24/4SFclq5UwPDjLC/QLVTuArCrk/yKaYgJe38am3bnq7zfH3mw0WP0LAAxwAA)}
 .lq8{background-image:url(data:image/webp;base64,UklGRowAAABXRUJQVlA4IIAAAADQBACdASoYABIAPu1qr1AppiSiqAqpMB2JQBibAVBscu9+84kh97A60H2p+U+aEAD+hq3ODF1NMfI5JeiG7EhqeYvgUDSB2Wkx/vMoy4s9SraMP1tiFCGFPDD7QZMtYDsXv2m30PjNlYrFZJkCzMFO5CeP2SrJGtUTwWnEV/oAAA==)}
 .lq9{background-image:url(data:image/webp;base64,UklGRuIAAABXRUJQVlA4INYAAADQBgCdASoYACMAPu1epk4ppKMiNVQMATAdiWMAxzW1wkG6QyhcyUPPOV7f0TS7hmeWMstoH6KxYNEf1oW4L4AA/goNLooJ1ohjDtSKbiPaIXzohneE6EiyMmgbdNnBEd+hD+qDSs6M0nJ4UrDLRpeq6WhQkY9bGVJCD5NBx1At1NLRP2V/wEUe+/kK+Lj/2Tq9InYVtSMC3LfCVfbOEcg4wnYQKDNR0TXrZtHsBQXEVnS4Tbfxa2TkiLxUSto3pnmer0MSm22PD396cI07xlgpmLx4YAAA)}
+/* Blog pages */
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+#reviews .spread{justify-content:flex-end}
+.lede{font-size:1.15rem;max-width:40rem;margin:-18px 0 48px}
+.byline{gap:12px;color:var(--muted);font-size:.95rem;margin-bottom:8px}
+.answer{background:var(--sage);border-radius:20px;padding:22px 26px;margin-bottom:40px}
+.answer b{display:block;font:700 1rem/1.3 var(--sans);margin-bottom:8px}
+.answer p{color:var(--ink)}
+.copy ul,.copy ol{color:var(--muted);line-height:1.75;padding-left:1.2em;margin:14px 0}
+.copy li{margin:6px 0}.copy li strong,.copy p strong{color:var(--ink)}
+.copy p+p{margin-top:14px}
+.copy a:not(.btn){color:var(--green);text-decoration:underline;text-underline-offset:3px}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{color:var(--ink);padding:18px 0}
+.faq details p{margin:0 0 18px}
+.copy .emi{margin-top:48px}
+.copy .emi .actions{margin-top:18px}
+.reading aside a{color:var(--muted);font-size:.95rem}
+.copy td:last-child{white-space:nowrap}
+@media(max-width:780px){.lede{font-size:1rem;margin:-8px 0 28px}.answer{padding:18px 20px}.copy table{font-size:.9rem}.copy td:last-child{white-space:normal}}
