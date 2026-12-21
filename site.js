@@ -207,3 +207,11 @@ if(emi){
   }
   emi.oninput=calculate;calculate();
 }
+// Once the page has loaded, fetch the remaining photos in the background so they are
+// ready before the visitor scrolls to them. Skipped when the browser asks to save data.
+addEventListener('load',()=>{
+  const c=navigator.connection;
+  if(c&&(c.saveData||/2g/.test(c.effectiveType||'')))return;
+  const warm=()=>{for(const img of all('img[loading=lazy]'))if(!img.closest('[hidden]'))img.loading='eager'};
+  'requestIdleCallback' in window?requestIdleCallback(warm,{timeout:2500}):setTimeout(warm,1200);
+});
