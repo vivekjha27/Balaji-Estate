@@ -334,3 +334,16 @@ img[class*="lq"]{background-size:cover;background-position:center}
 .reading aside a{color:var(--muted);font-size:.95rem}
 .copy td:last-child{white-space:nowrap}
 @media(max-width:780px){.lede{font-size:1rem;margin:-8px 0 28px}.answer{padding:18px 20px}.copy table{font-size:.9rem}.copy td:last-child{white-space:normal}}
+/* SEO additions */
+h1 .where{display:block;font:500 clamp(1rem,1.6vw,1.3rem)/1.4 "DM Sans",Arial,sans-serif;letter-spacing:0;color:var(--muted);margin-top:14px}
+.guides{margin:40px 0 8px;padding-top:28px;border-top:1px solid var(--line)}
+.copy .guides h2{font-size:1.35rem;margin:0 0 10px}
+.guides ul{list-style:none;padding:0;margin:0}
+.guides li{border-bottom:1px solid var(--line)}
+.guides a{display:block;padding:14px 0;color:var(--green);font-weight:600}
+.guides a:hover{text-decoration:underline;text-underline-offset:4px}
+.faq summary{list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px}.faq summary::-webkit-details-marker{display:none}.faq summary::after{content:"+";font:400 1.6rem/1 var(--sans);color:var(--green);flex:none}.faq details[open] summary::after{content:"\2212"}
+.faq summary h3{display:inline;font:600 clamp(1.05rem,1.4vw,1.25rem)/1.4 var(--sans);letter-spacing:-.01em;color:var(--ink)}
+#faq .faq{max-width:900px}
+#faq details p{max-width:720px}
+.notfound{padding:40px 0 100px}.notfound p{font-size:1.15rem;margin:18px 0 32px;max-width:36rem}

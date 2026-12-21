@@ -6,6 +6,7 @@ from datetime import date
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from posts import POSTS  # noqa: E402
+from photos import ALT  # noqa: E402
 from PIL import Image  # noqa: E402
 
 os.chdir(sys.argv[1])
@@ -43,6 +44,7 @@ def img(n, alt, sizes, eager=False, a=''):
     """a = path prefix for assets ('' at the root, '../' inside blog/)."""
     w, h = Image.open(f'photo-{n}.webp').size
     load = 'fetchpriority="high"' if eager else 'loading="lazy" decoding="async"'
+    alt = ALT.get(n, alt)
     return (f'<img class="lq{n}" src="{a}photo-{n}.webp" alt="{html.escape(alt)}" {load} width="{w}" height="{h}" '
             f'srcset="{srcset(n, a)}" sizes="{sizes}">')
 
@@ -53,7 +55,8 @@ def head(title, desc, url, og_img, kind, ld, prefix='../'):
         f'<meta property="og:type" content="{kind}"><meta property="og:url" content="{url}"><meta property="og:title" content="{html.escape(title)}">'
         f'<meta property="og:description" content="{html.escape(desc)}"><meta property="og:image" content="{SITE}{og_img}">'
         '<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:site_name" content="Balaji Estate">'
-        '<meta property="og:locale" content="en_IN"><meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#f7f6f2">\n'
+        '<meta property="og:locale" content="en_IN"><meta name="twitter:card" content="summary_large_image"><meta name="robots" content="index, follow, max-image-preview:large"><meta name="theme-color" content="#f7f6f2">\n'
+        f'<link rel="alternate" type="application/rss+xml" title="Balaji Estate property guides" href="{SITE}blog/feed.xml">'
         f'<link rel="icon" href="{prefix}favicon-48.png" sizes="48x48" type="image/png"><link rel="apple-touch-icon" href="{prefix}apple-touch-icon.png">'
         f'<link rel="stylesheet" href="{prefix}{CSS}">\n{FONTS}\n<script defer src="{prefix}{JS}"></script>'
         + ''.join(f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>' for x in ld)
@@ -79,7 +82,7 @@ for p in POSTS:
     url = f'{SITE}blog/{p["slug"]}.html'
     sections = re.findall(r'<h2 id="([^"]+)">([^<]+)</h2>', p['body'])
     toc = ''.join(f'<a href="#{i}">{t}</a>' for i, t in sections) + '<a href="#faq">Questions</a>'
-    faq = ''.join(f'<details><summary>{q}</summary><p>{a}</p></details>' for q, a in p['faq'])
+    faq = ''.join(f'<details><summary><h3>{q}</h3></summary><p>{a}</p></details>' for q, a in p['faq'])
     plain = lambda s: re.sub(r'<[^>]+>', '', s)
     ld = [
         {"@context": "https://schema.org", "@type": "BlogPosting", "headline": p['title'], "description": p['description'],
@@ -110,7 +113,7 @@ for p in POSTS:
         f'<div class="actions"><a class="btn" href="{wa}">WhatsApp Harish {ARROW}</a><a class="btn outline" href="../properties.html">See properties</a></div></div>'
         '<p class="note">General information, not legal, tax or financial advice. Rates and rules change; confirm with the relevant authority or your adviser before you act.</p>'
         '</div></div></article>'
-        '<section class="library"><div class="heading"><div><h2>Keep <em>reading.</em></h2></div><a class="btn outline" href="./">All articles</a></div>'
+        '<section class="library"><div class="heading"><div><h2>Keep <em>reading.</em></h2></div><a class="btn outline" href="./">All property guides</a></div>'
         '<div class="grid post-grid">' + ''.join(card(q) for q in others) + '</div></section></div>'
     )
     out = page(head(p['seo_title'], p['description'], url, f'og-{p["photo"]}.jpg', 'article', ld), main, 'true')
@@ -130,7 +133,7 @@ main = ('<div class="wrap sub blog"><h1>Mumbai property, <em>explained.</em></h1
         '<p class="lede">Straight answers on buying a home in Mumbai\'s western suburbs: costs, paperwork, loans and neighbourhoods. Written by the people who do this every day.</p>'
         + feature + f'<section class="library"><h2>All <em>articles.</em></h2><div class="grid post-grid">{grid}</div></section></div>')
 desc = 'Guides to buying a home in Mumbai: stamp duty, MahaRERA checks, resale documents, home loans, carpet area and the best western-suburb neighbourhoods.'
-out = page(head('Mumbai Property Blog: Buying Guides and Advice | Balaji Estate', desc, SITE + 'blog/',
+out = page(head('Mumbai Property Guides and Blog | Balaji Estate', desc, SITE + 'blog/',
                 f'og-{first["photo"]}.jpg', 'website', index_ld), main, 'page')
 open('blog/index.html', 'w', encoding='utf-8', newline='\n').write(out)
 print('wrote blog/index.html')
@@ -153,3 +156,18 @@ xml = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemap
 xml += ''.join(f'  <url><loc>{SITE}{u}</loc><lastmod>{TODAY}</lastmod></url>\n' for u in pages)
 open('sitemap.xml', 'w', encoding='utf-8', newline='\n').write(xml + '</urlset>\n')
 print('sitemap', len(pages), 'urls')
+
+# RSS feed for the blog
+from email.utils import format_datetime  # noqa: E402
+from datetime import datetime, timezone  # noqa: E402
+now = format_datetime(datetime.now(timezone.utc))
+rss = ['<?xml version="1.0" encoding="UTF-8"?>', '<rss version="2.0"><channel>',
+       '<title>Balaji Estate: Mumbai property guides</title>', f'<link>{SITE}blog/</link>',
+       '<description>Guides to buying a home in Mumbai\'s western suburbs.</description>', '<language>en-in</language>', f'<lastBuildDate>{now}</lastBuildDate>']
+for p in POSTS:
+    u = f'{SITE}blog/{p["slug"]}.html'
+    rss.append(f'<item><title>{html.escape(p["title"])}</title><link>{u}</link><guid>{u}</guid><pubDate>{now}</pubDate>'
+               f'<description>{html.escape(p["description"])}</description></item>')
+rss.append('</channel></rss>')
+open('blog/feed.xml', 'w', encoding='utf-8', newline='\n').write('\n'.join(rss) + '\n')
+print('wrote blog/feed.xml')
