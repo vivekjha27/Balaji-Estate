@@ -34,7 +34,8 @@ small,.fields label,.contact label,.emi label{display:block;color:var(--muted);f
 header{padding:24px 0 16px;background:var(--bg);position:sticky;top:0;z-index:10}
 nav{position:relative;background:white;border:1px solid #e0e3de;border-radius:80px;padding:15px 32px;font-size:.9rem;font-weight:500}
 .brand{text-transform:uppercase;line-height:1.25;font:700 .92rem/1.25 var(--sans);letter-spacing:-.02em;gap:14px}
-.brand b{display:grid;place-items:center;width:34px;height:34px;background:var(--green);color:white;font-size:1.1rem;border-radius:50%}
+.brand img{width:auto;height:44px;object-fit:contain;flex:none}
+.foot-logo{width:min(220px,100%);height:auto;margin-bottom:20px}
 .brand small{font:500 .71rem/1.3 "DM Sans",Arial,sans-serif;letter-spacing:.12em;margin-top:1px}
 #links{gap:clamp(20px,2.3vw,36px)}
 nav .btn{padding:10px 23px}
@@ -215,7 +216,7 @@ h2.kicker{font:600 .76rem/1.45 "DM Sans",Arial,sans-serif;letter-spacing:.115em;
 }
 @media(max-width:780px){
 :root{--pad:20px}html{scroll-padding-top:84px}
-header{padding:14px 0 10px}nav{gap:6px;padding:10px 12px 10px 16px}.brand{font-size:.79rem;gap:9px}.brand small{font-size:.62rem;letter-spacing:.085em}.brand b{width:30px;height:30px;font-size:.95rem}
+header{padding:14px 0 10px}nav{gap:6px;padding:10px 12px 10px 16px}.brand{font-size:.79rem;gap:9px}.brand small{font-size:.62rem;letter-spacing:.085em}.brand img{height:36px}
 nav .btn{padding:10px 15px;font-size:.84rem}nav .btn svg{display:none}#menu{padding:7px}
 .hero{padding:26px 0 0}.eyebrow{font-size:.67rem;letter-spacing:.11em}
 .intro{display:block;margin:16px 0 24px}.intro h1{font-size:clamp(2.8rem,12.85vw,5.8rem);line-height:1.03}
