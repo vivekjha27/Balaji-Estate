@@ -25,7 +25,7 @@ POSTS = [
 <tr><td>Man and woman jointly</td><td>6%</td><td>1%, maximum ₹30,000</td></tr>
 </tbody>
 </table>
-<p>The 6% is made up of 5% stamp duty and a 1% metro cess that applies within Mumbai's municipal limits. The 1% concession for women applies only when the woman is the sole buyer, and the state attaches conditions to it, so confirm the current terms before you register.</p>
+<p>The 6% is made up of 5% stamp duty and a 1% metro cess that applies within Mumbai's municipal limits. The 1% concession for women applies to residential property bought by a woman in her own name; it does not apply to shops or offices, and adding a male co-buyer means the full 6% is due. The earlier rule that stopped her reselling to a man for 15 years was withdrawn in 2023, so she can now sell to anyone.</p>
 
 <h2 id="worked-example">A worked example</h2>
 <p>Take a 2 BHK in Kandivali West with an agreement value of ₹1.95 crore and a ready reckoner value of ₹1.60 crore. Duty is charged on the higher figure, ₹1.95 crore.</p>
@@ -72,7 +72,7 @@ POSTS = [
  "description": "A step-by-step guide to looking up any Maharashtra project on the MahaRERA website, what each document tells you and the red flags to watch for before you pay a booking amount.",
  "category": "Due diligence", "author": "Harish Khanna", "photo": 13, "minutes": 6,
  "summary": "Five minutes on the MahaRERA website can save you years of worry.",
- "answer": "Search the project's registration number (it starts with <strong>P5180</strong> for most Mumbai projects) on the <strong>MahaRERA website</strong>. Check the promoter, the proposed completion date and any extensions, the latest progress reports, the approvals and any complaints. Do not pay more than 10% before a registered agreement for sale.",
+ "answer": "Search the project's registration number (Mumbai projects start with <strong>P518</strong> or <strong>P519</strong>) on the <strong>MahaRERA website</strong>. Check the promoter, the proposed completion date and any extensions, the latest progress reports, the approvals and any complaints. Do not pay more than 10% before a registered agreement for sale.",
  "body": """
 <h2 id="why-it-matters">Why RERA registration matters</h2>
 <p>Under the Real Estate (Regulation and Development) Act, 2016, a project with more than 500 square metres of land or more than eight apartments must be registered with MahaRERA before it is advertised or sold. Registration means the developer has filed approvals, a completion date and a bank account where most buyers' money must be kept for that project.</p>
@@ -114,7 +114,7 @@ POSTS = [
   ("Do all projects need MahaRERA registration?", "Projects on more than 500 square metres of land or with more than eight apartments must register. Smaller projects and buildings completed before RERA came into force are generally outside it."),
   ("Does a resale flat need a RERA number?", "Usually not. Resale flats in buildings with an Occupancy Certificate are checked through the title documents and the society instead."),
   ("How much can a developer take before the agreement?", "No more than 10% of the cost of the flat before a written agreement for sale is registered."),
-  ("What does the P5180 in a registration number mean?", "Registration numbers carry a district code. Most projects in Mumbai Suburban district start with P5180."),
+  ("What does the P518 in a registration number mean?", "P stands for project, and the digits that follow carry a regional code. Projects in Mumbai usually start with P518 or P519."),
  ],
 },
 {
@@ -156,7 +156,7 @@ POSTS = [
 <p>A lawyer searches the Sub-Registrar records, usually for 30 years, and issues a title report. Many buyers also publish a public notice in newspapers inviting claims on the flat. Neither is required by law, but both are standard practice in Mumbai for good reason.</p>
 
 <h2 id="tds">TDS on the payment</h2>
-<p>When the price is ₹50 lakh or more, the buyer must deduct 1% TDS from the payment to a resident seller and deposit it with the income tax department. Rates are much higher when the seller is a non-resident. Ask your CA for the current form and due date before the final payment.</p>
+<p>When the price, or the stamp duty value if that is higher, is ₹50 lakh or more, the buyer must deduct 1% TDS on the whole amount paid to a resident seller and deposit it with the income tax department. This rule was carried into Section 393 of the new Income-tax Act, 2025, which applies from 1 April 2026. Rates are much higher when the seller is a non-resident. The forms changed with the new Act, so ask your CA for the current form and due date before the final payment.</p>
 
 <h2 id="order-of-steps">The usual order of steps</h2>
 <ol>
