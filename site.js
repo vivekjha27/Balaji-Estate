@@ -47,7 +47,7 @@ for(const b of all('[data-save]')){
     if(was)saved.delete(id);else saved.add(id);
     try{
       localStorage.setItem(savedKey,JSON.stringify([...saved]));
-      notify((was?'Removed from shortlist':'Saved on this device')+'<a href="'+one('nav .brand').href.replace(/index\.html$/,'properties.html?intent=Saved')+'">View saved</a>');
+      notify((was?'Removed from shortlist':'Saved on this device')+'<a href="'+new URL('properties.html?intent=Saved',one('nav .brand').href).href+'">View saved</a>');
     }catch{notify('Storage unavailable. This change is temporary.')}
     readSaved();filter();
   };

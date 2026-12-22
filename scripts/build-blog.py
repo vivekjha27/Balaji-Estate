@@ -7,6 +7,7 @@ from datetime import date
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from posts import POSTS  # noqa: E402
 from photos import ALT  # noqa: E402
+from business import business  # noqa: E402
 from PIL import Image  # noqa: E402
 
 os.chdir(sys.argv[1])
@@ -27,6 +28,8 @@ def relink(fragment, prefix='../'):
     def fix(u):
         if re.match(r'(https?:|#|tel:|mailto:|data:|\.\./)', u):
             return u
+        if u.startswith('./'):
+            u = u[2:]
         u = prefix + u
         if u == '../blog/':
             return './'
@@ -67,8 +70,7 @@ def page(head_html, main, current):
     return (head_html + '<body id="top"><a class="skip" href="#content">Skip to content</a>' + header
             + '<main id="content" tabindex="-1">' + main + '</main>' + relink(FOOTER) + '</body></html>\n')
 
-PUBLISHER = {"@type": "Organization", "name": "Balaji Estate Property Solutions", "url": SITE,
-             "logo": {"@type": "ImageObject", "url": SITE + "logo.png"}}
+PUBLISHER = business(context=False)
 
 def card(p):
     """Post card for pages inside blog/."""
@@ -87,7 +89,7 @@ for p in POSTS:
     ld = [
         {"@context": "https://schema.org", "@type": "BlogPosting", "headline": p['title'], "description": p['description'],
          "image": f'{SITE}og-{p["photo"]}.jpg', "datePublished": TODAY, "dateModified": TODAY, "inLanguage": "en-IN",
-         "articleSection": p['category'], "author": {"@type": "Person", "name": p['author']}, "publisher": PUBLISHER,
+         "articleSection": p['category'], "author": {"@type": "Person", "name": p['author'], "url": SITE + "#about"}, "publisher": PUBLISHER,
          "mainEntityOfPage": {"@type": "WebPage", "@id": url}, "url": url},
         {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": "Home", "item": SITE},
@@ -101,7 +103,7 @@ for p in POSTS:
     wa = WA + 'Hi%20Harish%2C%20I%20read%20your%20article%20on%20' + p['slug'].replace('-', '%20') + '%20and%20would%20like%20some%20advice.'
     main = (
         '<div class="wrap sub"><article class="story">'
-        f'<div class="breadcrumb" role="navigation" aria-label="Breadcrumb"><a href="../index.html">Home</a> / <a href="./">Blog</a> / {p["category"]}</div>'
+        f'<div class="breadcrumb" role="navigation" aria-label="Breadcrumb"><a href="../">Home</a> / <a href="./">Blog</a> / {p["category"]}</div>'
         f'<h1>{p["h1"]}</h1>'
         f'<div class="byline">{face}<span>{p["author"]} · Updated <time datetime="{TODAY}">{TODAY_TEXT}</time> · {p["minutes"]} min read</span></div>'
         '<div class="cover">' + img(p['photo'], p['title'], '(min-width:1440px) 1344px, 100vw', eager=True, a='../') + '</div>'

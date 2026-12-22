@@ -1,0 +1,39 @@
+# Balaji Estate Property Solutions
+
+> Real estate advisory on Link Road, Malad West, Mumbai, since 2000. Founded by Harish Khanna. Helps clients buy, sell and rent homes and offices across Mumbai's western suburbs: Malad West, Goregaon West, Kandivali West, Andheri West, Bangur Nagar, Juhu and Bandra West. MahaRERA agent registration A51800044944.
+
+Contact: Harish Khanna, +91 99875 02755, balajiestateconsultants@gmail.com. Office: Shop No. 4, Shiv Bhakti Apartment, Ahimsa Marg, off New Link Road, Malad West, Mumbai 400064. Open Monday to Saturday, 10 am to 8 pm.
+
+Services: buying a home, selling a property, renting and leasing, commercial spaces, property investment, and housing society redevelopment (feasibility, developer selection, tender management).
+
+## Main pages
+
+- [Home](https://balaji-estate.vercel.app/): services, neighbourhoods, client reviews and FAQ
+- [All properties](https://balaji-estate.vercel.app/properties.html): flats, penthouses, duplexes and offices, filterable by area, budget and BHK
+
+## Current listings
+
+- [3 BHK with private deck, Goregaon West: ₹3.40 Cr, 1,050 sq ft carpet, ready to move with OC](https://balaji-estate.vercel.app/goregaon-private-deck.html)
+- [4 BHK sky residence penthouse, Malad West: ₹5.85 Cr, 1,820 sq ft carpet](https://balaji-estate.vercel.app/malad-sky-residence.html)
+- [4 BHK garden duplex, Pali Hill, Bandra West: ₹14.50 Cr, 2,450 sq ft carpet](https://balaji-estate.vercel.app/bandra-garden-duplex.html)
+- [3 BHK sea-view terrace, Juhu Tara Road: ₹9.20 Cr, 1,650 sq ft carpet](https://balaji-estate.vercel.app/juhu-terrace.html)
+- [Apartment, Andheri West: ₹4.60 Cr, area on request](https://balaji-estate.vercel.app/andheri-residence.html)
+- [2 BHK corner residence, Kandivali West: ₹1.95 Cr, 740 sq ft carpet, nearing possession](https://balaji-estate.vercel.app/kandivali-corner-home.html)
+- [Studio office suite for lease, Andheri West: ₹2.85 lakh a month, 1,400 sq ft carpet](https://balaji-estate.vercel.app/andheri-studio-office.html)
+
+Listings and prices are illustrative; confirm availability, price and documents with the advisor.
+
+## Property guides
+
+- [Stamp Duty and Registration Charges in Mumbai (2026 Guide)](https://balaji-estate.vercel.app/blog/stamp-duty-registration-charges-mumbai.html): The rates, the maths and the paperwork for registering a home in Mumbai.
+- [How to Check a MahaRERA Project Registration Before You Buy](https://balaji-estate.vercel.app/blog/how-to-check-maharera-registration.html): Five minutes on the MahaRERA website can save you years of worry.
+- [Buying a Resale Flat in Mumbai: Documents to Check](https://balaji-estate.vercel.app/blog/resale-flat-documents-checklist-mumbai.html): The paperwork that separates a good resale deal from an expensive lesson.
+- [How Much Home Loan Can I Get on My Salary?](https://balaji-estate.vercel.app/blog/home-loan-eligibility-on-salary.html): Two limits decide your loan. Here is how to find both before you visit a bank.
+- [Carpet Area vs Built-up Area vs Super Built-up Area](https://balaji-estate.vercel.app/blog/carpet-area-vs-built-up-area.html): Three numbers, one flat. Here is the only one you should compare.
+- [Best Areas to Buy a Flat in Mumbai's Western Suburbs](https://balaji-estate.vercel.app/blog/best-areas-to-buy-flat-western-suburbs-mumbai.html): Twenty-five years of showing homes from Bandra to Kandivali, in one guide.
+
+## Optional
+
+- [Blog index](https://balaji-estate.vercel.app/blog/)
+- [RSS feed](https://balaji-estate.vercel.app/blog/feed.xml)
+- [Sitemap](https://balaji-estate.vercel.app/sitemap.xml)
