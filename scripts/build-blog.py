@@ -13,6 +13,7 @@ from PIL import Image  # noqa: E402
 os.chdir(sys.argv[1])
 SITE = 'https://balaji-estate.vercel.app/'
 TODAY = date.today().isoformat()
+PUBLISHED = '2026-12-21T10:00:00+05:30'  # first publication of the current guides (IST)
 TODAY_TEXT = date.today().strftime('%-d %B %Y') if os.name != 'nt' else date.today().strftime('%#d %B %Y')
 WA = 'https://wa.me/919987502755?text='
 ARROW = '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg>'
@@ -88,7 +89,7 @@ for p in POSTS:
     plain = lambda s: re.sub(r'<[^>]+>', '', s)
     ld = [
         {"@context": "https://schema.org", "@type": "BlogPosting", "headline": p['title'], "description": p['description'],
-         "image": f'{SITE}og-{p["photo"]}.jpg', "datePublished": TODAY, "dateModified": TODAY, "inLanguage": "en-IN",
+         "image": f'{SITE}og-{p["photo"]}.jpg', "datePublished": PUBLISHED, "dateModified": f"{TODAY}T10:00:00+05:30", "inLanguage": "en-IN",
          "articleSection": p['category'], "author": {"@type": "Person", "name": p['author'], "url": SITE + "#about"}, "publisher": PUBLISHER,
          "mainEntityOfPage": {"@type": "WebPage", "@id": url}, "url": url},
         {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
