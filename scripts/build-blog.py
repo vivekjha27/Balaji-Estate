@@ -150,7 +150,7 @@ home = re.sub(r'<div class="stories">.*?</a></div>(?=</div></section>)', lambda 
 open('index.html', 'w', encoding='utf-8', newline='\n').write(home)
 
 # sitemap
-pages = ['', 'properties.html'] + sorted(f for f in os.listdir('.') if f.endswith('.html') and f not in ('index.html', 'properties.html'))
+pages = ['', 'properties.html'] + sorted(f for f in os.listdir('.') if f.endswith('.html') and f not in ('index.html', 'properties.html', '404.html'))
 pages += ['blog/'] + [f'blog/{p["slug"]}.html' for p in POSTS]
 xml = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
 xml += ''.join(f'  <url><loc>{SITE}{u}</loc><lastmod>{TODAY}</lastmod></url>\n' for u in pages)
